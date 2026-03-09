@@ -1,0 +1,34 @@
+header{
+    background-color:lightgray;
+    justify-items: center;
+    
+
+}
+
+.container{
+    display: flex;
+    gap:20px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 100px;
+}
+
+.box{
+    display: flex;
+    border: 2px solid ;
+    width: 100px;
+    height: 100px;
+    align-items: center;
+    justify-content: center;
+    
+
+}
+
+.form{
+    display: flex;
+    margin-top: 50px;
+    justify-content: center;
+    
+}
+
+
